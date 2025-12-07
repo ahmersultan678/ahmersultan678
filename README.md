@@ -47,23 +47,7 @@ Always learning, always building. Let's connect!
 
 ---
 
-### 📊 GitHub Insights
-![Stats](https://github-readme-stats.vercel.app/api?username=ahmersultan678&theme=dracula&hide_border=true&show_icons=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmersultan678&theme=dracula&hide_border=true&layout=compact)
 
-> *“Code doesn’t lie. Build, learn, repeat.”*
 
----
-
-## Popular Repositories
-
-*(Add your top repos here — e.g., C++ projects, web apps, assembly experiments)*
-
-| [Repo Name](LINK) | [Repo Name](LINK) |
-|---|---|
-| `C++` | `HTML/CSS/JS` |
-| Short cool desc | Short cool desc |
-
----
 
 *Made with 🔥 using GitHub Markdown & Shields.io*
